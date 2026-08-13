@@ -1,0 +1,14 @@
+8-BIT RAM SIMULATION RESULTS
+============================
+
+Memory Size: 16 x 8 bits
+
+WRITE: Address =  3, Data = aa
+WRITE: Address =  5, Data = 55
+WRITE: Address = 10, Data = f0
+
+READ : Address =  3, Data = aa
+READ : Address =  5, Data = 55
+READ : Address = 10, Data = f0
+
+RAM TEST COMPLETED SUCCESSFULLY
